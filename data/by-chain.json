@@ -1,1267 +1,1260 @@
 [
   {
     "chain": "Ethereum",
-    "protocolTvlUsd": 185536493705.8287,
-    "protocolCount": 1797,
-    "poolCount": 4427,
-    "poolTvlUsd": 65742462306
+    "protocolTvlUsd": 189640120422.5841,
+    "protocolCount": 1799,
+    "poolCount": 4074,
+    "poolTvlUsd": 67623912590
   },
   {
     "chain": "Bitcoin",
-    "protocolTvlUsd": 88545388842.4033,
+    "protocolTvlUsd": 93953713098.72226,
     "protocolCount": 158,
     "poolCount": 2,
-    "poolTvlUsd": 4735650
+    "poolTvlUsd": 5104784
   },
   {
     "chain": "OwnTokens",
-    "protocolTvlUsd": 26605760041.055008,
+    "protocolTvlUsd": 27213587563.0556,
     "protocolCount": 15,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "borrowed",
-    "protocolTvlUsd": 23361967840.872868,
-    "protocolCount": 552,
+    "protocolTvlUsd": 23605518611.143044,
+    "protocolCount": 553,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Solana",
-    "protocolTvlUsd": 17711368628.57074,
-    "protocolCount": 450,
-    "poolCount": 4067,
-    "poolTvlUsd": 6757612764
-  },
-  {
-    "chain": "Tron",
-    "protocolTvlUsd": 16363280976.816957,
-    "protocolCount": 99,
-    "poolCount": 24,
-    "poolTvlUsd": 2580950684
+    "protocolTvlUsd": 18211718567.352055,
+    "protocolCount": 455,
+    "poolCount": 4025,
+    "poolTvlUsd": 6993054812
   },
   {
     "chain": "Binance-OwnTokens",
-    "protocolTvlUsd": 16109026377.099157,
+    "protocolTvlUsd": 16589888291.187456,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Tron",
+    "protocolTvlUsd": 16540446008.085354,
+    "protocolCount": 101,
+    "poolCount": 24,
+    "poolTvlUsd": 2626729505
+  },
+  {
     "chain": "Binance",
-    "protocolTvlUsd": 10819357996.063242,
-    "protocolCount": 1058,
+    "protocolTvlUsd": 11128608292.825275,
+    "protocolCount": 1060,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Hyperliquid L1",
-    "protocolTvlUsd": 9100001683.11709,
-    "protocolCount": 218,
+    "protocolTvlUsd": 9216893859.118813,
+    "protocolCount": 219,
     "poolCount": 425,
-    "poolTvlUsd": 2701059506
+    "poolTvlUsd": 2779683035
   },
   {
     "chain": "Ethereum-OwnTokens",
-    "protocolTvlUsd": 8413092249.981824,
+    "protocolTvlUsd": 8472721664.1542425,
     "protocolCount": 12,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Base",
-    "protocolTvlUsd": 6330378889.048414,
-    "protocolCount": 902,
-    "poolCount": 1818,
-    "poolTvlUsd": 4780126036
+    "protocolTvlUsd": 6532747041.14399,
+    "protocolCount": 904,
+    "poolCount": 1834,
+    "poolTvlUsd": 4950852558
   },
   {
     "chain": "staking",
-    "protocolTvlUsd": 4984289624.692948,
-    "protocolCount": 1583,
+    "protocolTvlUsd": 4981402189.100674,
+    "protocolCount": 1584,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Ripple",
-    "protocolTvlUsd": 3780659190.583738,
+    "protocolTvlUsd": 3856006352.1638336,
     "protocolCount": 53,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Arbitrum",
-    "protocolTvlUsd": 3238376437.537715,
-    "protocolCount": 977,
-    "poolCount": 799,
-    "poolTvlUsd": 2894231276
+    "protocolTvlUsd": 3304603166.6114078,
+    "protocolCount": 976,
+    "poolCount": 802,
+    "poolTvlUsd": 2935552816
   },
   {
     "chain": "Ink",
-    "protocolTvlUsd": 1798456624.0873544,
+    "protocolTvlUsd": 1834067690.41156,
     "protocolCount": 30,
     "poolCount": 25,
-    "poolTvlUsd": 1145674350
+    "poolTvlUsd": 1166507022
+  },
+  {
+    "chain": "Avalanche",
+    "protocolTvlUsd": 1658966012.8432164,
+    "protocolCount": 503,
+    "poolCount": 249,
+    "poolTvlUsd": 1414936505
   },
   {
     "chain": "Robinhood Chain",
-    "protocolTvlUsd": 1610532387.0717485,
-    "protocolCount": 336,
-    "poolCount": 204,
-    "poolTvlUsd": 1162891778
+    "protocolTvlUsd": 1651220225.3827245,
+    "protocolCount": 339,
+    "poolCount": 207,
+    "poolTvlUsd": 1169192934
   },
   {
     "chain": "X Layer-OwnTokens",
-    "protocolTvlUsd": 1526803905.3289328,
+    "protocolTvlUsd": 1588143113.1979334,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Avalanche",
-    "protocolTvlUsd": 1523068149.5331256,
-    "protocolCount": 503,
-    "poolCount": 250,
-    "poolTvlUsd": 1402481174
-  },
-  {
     "chain": "X Layer",
-    "protocolTvlUsd": 1509754206.5120087,
+    "protocolTvlUsd": 1530569461.2061708,
     "protocolCount": 59,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "vesting",
-    "protocolTvlUsd": 1489462920.44489,
+    "protocolTvlUsd": 1444955185.692026,
     "protocolCount": 36,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Doge",
-    "protocolTvlUsd": 1360285187.5493474,
+    "protocolTvlUsd": 1387595471.338689,
     "protocolCount": 28,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Monad",
-    "protocolTvlUsd": 1310315334.5102937,
+    "protocolTvlUsd": 1311975698.1664686,
     "protocolCount": 151,
-    "poolCount": 233,
-    "poolTvlUsd": 874339492
+    "poolCount": 230,
+    "poolTvlUsd": 871761134
   },
   {
     "chain": "Arc",
-    "protocolTvlUsd": 1216142267.94781,
-    "protocolCount": 74,
+    "protocolTvlUsd": 1255481696.848129,
+    "protocolCount": 75,
     "poolCount": 19,
-    "poolTvlUsd": 456126255
+    "poolTvlUsd": 462183887
   },
   {
     "chain": "Optimism",
-    "protocolTvlUsd": 1094706730.66877,
-    "protocolCount": 356,
+    "protocolTvlUsd": 1118477597.8353102,
+    "protocolCount": 357,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Zcash",
-    "protocolTvlUsd": 1054716091.431874,
+    "protocolTvlUsd": 1067848096.8285872,
     "protocolCount": 11,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Sui",
-    "protocolTvlUsd": 919503392.3462979,
+    "protocolTvlUsd": 924624182.8045685,
     "protocolCount": 125,
-    "poolCount": 214,
-    "poolTvlUsd": 188415369
-  },
-  {
-    "chain": "Near",
-    "protocolTvlUsd": 883841616.1932899,
-    "protocolCount": 45,
-    "poolCount": 9,
-    "poolTvlUsd": 62648866
+    "poolCount": 215,
+    "poolTvlUsd": 193440693
   },
   {
     "chain": "Plasma",
-    "protocolTvlUsd": 859382915.488986,
+    "protocolTvlUsd": 849755890.384876,
     "protocolCount": 73,
     "poolCount": 38,
-    "poolTvlUsd": 494008544
+    "poolTvlUsd": 492201576
+  },
+  {
+    "chain": "Near",
+    "protocolTvlUsd": 846096027.939212,
+    "protocolCount": 45,
+    "poolCount": 9,
+    "poolTvlUsd": 59266002
   },
   {
     "chain": "Polygon",
-    "protocolTvlUsd": 853310118.7586967,
-    "protocolCount": 657,
-    "poolCount": 433,
-    "poolTvlUsd": 292706316
+    "protocolTvlUsd": 824526767.9540932,
+    "protocolCount": 656,
+    "poolCount": 432,
+    "poolTvlUsd": 298700423
   },
   {
     "chain": "Stellar",
-    "protocolTvlUsd": 685120832.8545427,
+    "protocolTvlUsd": 737482243.0577067,
     "protocolCount": 43,
     "poolCount": 18,
-    "poolTvlUsd": 682664736
+    "poolTvlUsd": 687536161
   },
   {
     "chain": "Stable",
-    "protocolTvlUsd": 437217039.7788056,
+    "protocolTvlUsd": 506075919.75111276,
     "protocolCount": 20,
     "poolCount": 6,
-    "poolTvlUsd": 398924615
+    "poolTvlUsd": 449960760
   },
   {
     "chain": "Mantle",
-    "protocolTvlUsd": 436589630.22457385,
+    "protocolTvlUsd": 452623822.58842444,
     "protocolCount": 122,
     "poolCount": 38,
-    "poolTvlUsd": 27904000
+    "poolTvlUsd": 28528467
+  },
+  {
+    "chain": "Pharos",
+    "protocolTvlUsd": 438424788.41740584,
+    "protocolCount": 19,
+    "poolCount": 2,
+    "poolTvlUsd": 4087672
   },
   {
     "chain": "Anubis",
-    "protocolTvlUsd": 428085051.2706645,
+    "protocolTvlUsd": 431440519.4537714,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Aptos",
-    "protocolTvlUsd": 428027983.4632376,
-    "protocolCount": 80,
+    "protocolTvlUsd": 429198725.1570862,
+    "protocolCount": 79,
     "poolCount": 49,
-    "poolTvlUsd": 67030960
-  },
-  {
-    "chain": "Pharos",
-    "protocolTvlUsd": 404587994.39140886,
-    "protocolCount": 19,
-    "poolCount": 2,
-    "poolTvlUsd": 4087082
+    "poolTvlUsd": 66977116
   },
   {
     "chain": "TON",
-    "protocolTvlUsd": 385453608.7627343,
-    "protocolCount": 80,
-    "poolCount": 116,
-    "poolTvlUsd": 34836705
+    "protocolTvlUsd": 393751779.5740624,
+    "protocolCount": 81,
+    "poolCount": 115,
+    "poolTvlUsd": 35511408
   },
   {
     "chain": "Bittensor",
-    "protocolTvlUsd": 347653597.4964737,
+    "protocolTvlUsd": 340644675.69250494,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Tron-OwnTokens",
-    "protocolTvlUsd": 285876068.68393403,
+    "protocolTvlUsd": 289416566.7641759,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "xDai",
-    "protocolTvlUsd": 274521305.293261,
+    "protocolTvlUsd": 275935395.2775076,
     "protocolCount": 77,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Algorand",
-    "protocolTvlUsd": 240269200.27519405,
-    "protocolCount": 45,
-    "poolCount": 20,
-    "poolTvlUsd": 26820679
-  },
-  {
     "chain": "Flare",
-    "protocolTvlUsd": 235589052.3399801,
+    "protocolTvlUsd": 241762291.84779018,
     "protocolCount": 53,
     "poolCount": 60,
-    "poolTvlUsd": 64253019
+    "poolTvlUsd": 66517036
   },
   {
-    "chain": "Stacks",
-    "protocolTvlUsd": 208590258.23407722,
-    "protocolCount": 17,
-    "poolCount": 11,
-    "poolTvlUsd": 83477479
-  },
-  {
-    "chain": "Litecoin",
-    "protocolTvlUsd": 183262667.99297193,
-    "protocolCount": 29,
-    "poolCount": 0,
-    "poolTvlUsd": 0
+    "chain": "Algorand",
+    "protocolTvlUsd": 230073268.03853923,
+    "protocolCount": 44,
+    "poolCount": 20,
+    "poolTvlUsd": 25106052
   },
   {
     "chain": "Provenance",
-    "protocolTvlUsd": 180991735.78875908,
+    "protocolTvlUsd": 217967274.6214923,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Stacks",
+    "protocolTvlUsd": 206501291.2975369,
+    "protocolCount": 17,
+    "poolCount": 11,
+    "poolTvlUsd": 85118817
+  },
+  {
+    "chain": "Litecoin",
+    "protocolTvlUsd": 184728265.22332895,
+    "protocolCount": 28,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "BSquared",
-    "protocolTvlUsd": 171166039.1411906,
-    "protocolCount": 24,
+    "protocolTvlUsd": 183062649.34089988,
+    "protocolCount": 25,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Solana-OwnTokens",
-    "protocolTvlUsd": 126971948.7231282,
+    "protocolTvlUsd": 129608423.62517452,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Tempo",
-    "protocolTvlUsd": 118118874.3767861,
+    "protocolTvlUsd": 116592743.91802905,
     "protocolCount": 12,
-    "poolCount": 5,
-    "poolTvlUsd": 54585164
+    "poolCount": 6,
+    "poolTvlUsd": 53969174
   },
   {
     "chain": "Starknet",
-    "protocolTvlUsd": 92300771.13847707,
+    "protocolTvlUsd": 93201648.79401685,
     "protocolCount": 51,
     "poolCount": 120,
-    "poolTvlUsd": 42566225
+    "poolTvlUsd": 41397818
   },
   {
     "chain": "Cronos",
-    "protocolTvlUsd": 89462040.84352204,
+    "protocolTvlUsd": 91941666.53171691,
     "protocolCount": 122,
-    "poolCount": 149,
-    "poolTvlUsd": 70200818
+    "poolCount": 150,
+    "poolTvlUsd": 72375722
   },
   {
     "chain": "Cardano",
-    "protocolTvlUsd": 87185155.84348707,
+    "protocolTvlUsd": 86320211.37710986,
     "protocolCount": 75,
     "poolCount": 59,
-    "poolTvlUsd": 13398558
+    "poolTvlUsd": 12620747
   },
   {
     "chain": "Morph",
-    "protocolTvlUsd": 81154746.2349607,
+    "protocolTvlUsd": 84534260.9503123,
     "protocolCount": 18,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "zkLighter",
-    "protocolTvlUsd": 79839361.245908,
+    "protocolTvlUsd": 82427450.809716,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "pool2",
-    "protocolTvlUsd": 74612270.86103772,
+    "protocolTvlUsd": 75969131.36032924,
     "protocolCount": 593,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "dYdX",
-    "protocolTvlUsd": 60639606.42876703,
+    "protocolTvlUsd": 60039378.03116464,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Mantle-OwnTokens",
-    "protocolTvlUsd": 56531434.46474648,
+    "protocolTvlUsd": 55128095.98931012,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Filecoin",
-    "protocolTvlUsd": 52355064.57384993,
+    "protocolTvlUsd": 52055904.49457763,
     "protocolCount": 21,
     "poolCount": 3,
-    "poolTvlUsd": 10620548
-  },
-  {
-    "chain": "Hedera",
-    "protocolTvlUsd": 47237574.04652988,
-    "protocolCount": 23,
-    "poolCount": 18,
-    "poolTvlUsd": 2409052
-  },
-  {
-    "chain": "Berachain",
-    "protocolTvlUsd": 46083788.43715209,
-    "protocolCount": 99,
-    "poolCount": 29,
-    "poolTvlUsd": 55832355
-  },
-  {
-    "chain": "Katana",
-    "protocolTvlUsd": 42945969.31285677,
-    "protocolCount": 28,
-    "poolCount": 36,
-    "poolTvlUsd": 29128753
+    "poolTvlUsd": 10651363
   },
   {
     "chain": "ApeChain",
-    "protocolTvlUsd": 42462016.69613392,
+    "protocolTvlUsd": 48598697.72960108,
     "protocolCount": 18,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Bitcoincash",
-    "protocolTvlUsd": 41422210.38591232,
-    "protocolCount": 8,
-    "poolCount": 1,
-    "poolTvlUsd": 20760
+    "chain": "Hedera",
+    "protocolTvlUsd": 46954841.734113045,
+    "protocolCount": 23,
+    "poolCount": 18,
+    "poolTvlUsd": 2398204
+  },
+  {
+    "chain": "Berachain",
+    "protocolTvlUsd": 46703602.000711985,
+    "protocolCount": 99,
+    "poolCount": 28,
+    "poolTvlUsd": 58197152
   },
   {
     "chain": "RSK",
-    "protocolTvlUsd": 40932561.518569335,
+    "protocolTvlUsd": 44439331.57467724,
     "protocolCount": 27,
     "poolCount": 6,
-    "poolTvlUsd": 1723259
+    "poolTvlUsd": 1790483
+  },
+  {
+    "chain": "Katana",
+    "protocolTvlUsd": 42710493.28891149,
+    "protocolCount": 28,
+    "poolCount": 36,
+    "poolTvlUsd": 29205845
   },
   {
     "chain": "Pulse",
-    "protocolTvlUsd": 39609164.01010321,
+    "protocolTvlUsd": 41938916.98792265,
     "protocolCount": 63,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Bitcoincash",
+    "protocolTvlUsd": 41282547.94474412,
+    "protocolCount": 8,
+    "poolCount": 1,
+    "poolTvlUsd": 20886
+  },
+  {
     "chain": "Mezo",
-    "protocolTvlUsd": 38664479.13433641,
+    "protocolTvlUsd": 40996090.00603776,
     "protocolCount": 12,
     "poolCount": 5,
-    "poolTvlUsd": 38463810
+    "poolTvlUsd": 41273706
   },
   {
     "chain": "Kaspa",
-    "protocolTvlUsd": 37608135.454904646,
+    "protocolTvlUsd": 35929857.53535529,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Sei",
-    "protocolTvlUsd": 36312640.32365813,
+    "protocolTvlUsd": 35779184.993589744,
     "protocolCount": 63,
     "poolCount": 8,
-    "poolTvlUsd": 279093152
+    "poolTvlUsd": 279059665
   },
   {
     "chain": "World Chain",
-    "protocolTvlUsd": 34646780.89119915,
+    "protocolTvlUsd": 35458447.41198824,
     "protocolCount": 22,
     "poolCount": 1,
-    "poolTvlUsd": 87846
+    "poolTvlUsd": 87508
   },
   {
     "chain": "BOT Chain",
-    "protocolTvlUsd": 34602058.1256684,
+    "protocolTvlUsd": 34630854.83849838,
     "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Move",
-    "protocolTvlUsd": 33663664.04024295,
+    "protocolTvlUsd": 33672427.76246039,
     "protocolCount": 16,
     "poolCount": 3,
-    "poolTvlUsd": 119485
-  },
-  {
-    "chain": "RISE",
-    "protocolTvlUsd": 31863623.206135992,
-    "protocolCount": 7,
-    "poolCount": 3,
-    "poolTvlUsd": 13139881
+    "poolTvlUsd": 127342
   },
   {
     "chain": "Proton",
-    "protocolTvlUsd": 31850012.178972658,
+    "protocolTvlUsd": 32219602.51711696,
     "protocolCount": 5,
     "poolCount": 6,
-    "poolTvlUsd": 97520
+    "poolTvlUsd": 101282
+  },
+  {
+    "chain": "RISE",
+    "protocolTvlUsd": 31591014.479151476,
+    "protocolCount": 7,
+    "poolCount": 3,
+    "poolTvlUsd": 13135604
   },
   {
     "chain": "GateLayer-OwnTokens",
-    "protocolTvlUsd": 30938653.64376706,
+    "protocolTvlUsd": 31023180.472945035,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Manta",
-    "protocolTvlUsd": 30056804.55472163,
+    "protocolTvlUsd": 30372988.823458444,
     "protocolCount": 61,
     "poolCount": 2,
-    "poolTvlUsd": 75394
+    "poolTvlUsd": 76770
   },
   {
     "chain": "EthereumClassic",
-    "protocolTvlUsd": 28979530.896738343,
-    "protocolCount": 17,
+    "protocolTvlUsd": 28531865.5636579,
+    "protocolCount": 18,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Citrea",
-    "protocolTvlUsd": 28835477.785901193,
+    "protocolTvlUsd": 28426061.91977336,
     "protocolCount": 13,
     "poolCount": 7,
-    "poolTvlUsd": 4251201
+    "poolTvlUsd": 4503065
   },
   {
     "chain": "Thorchain",
-    "protocolTvlUsd": 28326225.218891677,
+    "protocolTvlUsd": 28299992.658561487,
     "protocolCount": 7,
     "poolCount": 7,
-    "poolTvlUsd": 6757485
+    "poolTvlUsd": 6728779
   },
   {
     "chain": "Plume Mainnet",
-    "protocolTvlUsd": 27646766.93858126,
+    "protocolTvlUsd": 28291031.25240834,
     "protocolCount": 36,
     "poolCount": 18,
-    "poolTvlUsd": 121047234
+    "poolTvlUsd": 123863241
+  },
+  {
+    "chain": "Linea",
+    "protocolTvlUsd": 28270845.844926316,
+    "protocolCount": 149,
+    "poolCount": 38,
+    "poolTvlUsd": 115596023
   },
   {
     "chain": "EOS",
-    "protocolTvlUsd": 27299540.67541302,
+    "protocolTvlUsd": 27654208.193110228,
     "protocolCount": 23,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Linea",
-    "protocolTvlUsd": 27149839.134815857,
-    "protocolCount": 149,
-    "poolCount": 36,
-    "poolTvlUsd": 109986474
-  },
-  {
     "chain": "Fraxtal",
-    "protocolTvlUsd": 27126961.409987487,
+    "protocolTvlUsd": 27189190.30285426,
     "protocolCount": 28,
     "poolCount": 58,
-    "poolTvlUsd": 16261950
+    "poolTvlUsd": 16489935
   },
   {
     "chain": "Morph-OwnTokens",
-    "protocolTvlUsd": 26597922.732951548,
+    "protocolTvlUsd": 26913189.421946727,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "XION",
+    "protocolTvlUsd": 25863744.457996957,
+    "protocolCount": 2,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Injective",
-    "protocolTvlUsd": 21318413.858075984,
-    "protocolCount": 30,
+    "protocolTvlUsd": 21779410.24921485,
+    "protocolCount": 31,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Etherlink",
-    "protocolTvlUsd": 20884196.020265214,
+    "protocolTvlUsd": 20917106.56090471,
     "protocolCount": 17,
     "poolCount": 5,
-    "poolTvlUsd": 8180405
-  },
-  {
-    "chain": "Sonic",
-    "protocolTvlUsd": 20282583.46609512,
-    "protocolCount": 163,
-    "poolCount": 62,
-    "poolTvlUsd": 12909592
-  },
-  {
-    "chain": "Tezos",
-    "protocolTvlUsd": 19672477.29746175,
-    "protocolCount": 22,
-    "poolCount": 0,
-    "poolTvlUsd": 0
+    "poolTvlUsd": 8180011
   },
   {
     "chain": "HydraDX",
-    "protocolTvlUsd": 19131773.814206347,
+    "protocolTvlUsd": 19530354.034925528,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Klaytn",
-    "protocolTvlUsd": 18822812.7592501,
-    "protocolCount": 69,
+    "chain": "Sonic",
+    "protocolTvlUsd": 19523728.521716822,
+    "protocolCount": 163,
+    "poolCount": 63,
+    "poolTvlUsd": 12961469
+  },
+  {
+    "chain": "Tezos",
+    "protocolTvlUsd": 19518513.739075825,
+    "protocolCount": 22,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Unichain",
-    "protocolTvlUsd": 18474436.03184451,
+    "protocolTvlUsd": 19496067.621459115,
     "protocolCount": 54,
     "poolCount": 21,
-    "poolTvlUsd": 7417963
+    "poolTvlUsd": 7478832
+  },
+  {
+    "chain": "Klaytn",
+    "protocolTvlUsd": 19214204.179281298,
+    "protocolCount": 69,
+    "poolCount": 0,
+    "poolTvlUsd": 0
   },
   {
     "chain": "Chiliz",
-    "protocolTvlUsd": 17686748.78804641,
+    "protocolTvlUsd": 17325463.055530798,
     "protocolCount": 13,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "XION",
-    "protocolTvlUsd": 17348241.876308788,
-    "protocolCount": 2,
+    "chain": "Immutable zkEVM",
+    "protocolTvlUsd": 17007666.534255456,
+    "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Immutable zkEVM",
-    "protocolTvlUsd": 17020797.787543036,
-    "protocolCount": 4,
+    "chain": "Elysium Kinetiq",
+    "protocolTvlUsd": 16921282.650385324,
+    "protocolCount": 32,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Polkadot",
-    "protocolTvlUsd": 15807442.115742564,
+    "protocolTvlUsd": 15514778.103616185,
     "protocolCount": 12,
     "poolCount": 26,
-    "poolTvlUsd": 16435390
-  },
-  {
-    "chain": "Elysium Kinetiq",
-    "protocolTvlUsd": 15362149.145725762,
-    "protocolCount": 30,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Canton",
-    "protocolTvlUsd": 13443079.71327716,
-    "protocolCount": 7,
-    "poolCount": 5,
-    "poolTvlUsd": 1702917
+    "poolTvlUsd": 16552723
   },
   {
     "chain": "Merlin",
-    "protocolTvlUsd": 13431288.140985873,
+    "protocolTvlUsd": 14227647.411426917,
     "protocolCount": 22,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Celo",
-    "protocolTvlUsd": 13312129.28614883,
-    "protocolCount": 67,
-    "poolCount": 53,
-    "poolTvlUsd": 7290728
+    "chain": "Canton",
+    "protocolTvlUsd": 14005045.912383048,
+    "protocolCount": 7,
+    "poolCount": 5,
+    "poolTvlUsd": 1780053
   },
   {
-    "chain": "Astar",
-    "protocolTvlUsd": 12835132.067216614,
-    "protocolCount": 41,
-    "poolCount": 1,
-    "poolTvlUsd": 131725
+    "chain": "Celo",
+    "protocolTvlUsd": 13167587.439477174,
+    "protocolCount": 68,
+    "poolCount": 53,
+    "poolTvlUsd": 6891998
   },
   {
     "chain": "Strato",
-    "protocolTvlUsd": 12741320.920662958,
+    "protocolTvlUsd": 12714920.141361237,
     "protocolCount": 4,
     "poolCount": 1,
-    "poolTvlUsd": 1604958
+    "poolTvlUsd": 1605200
   },
   {
     "chain": "Fluent",
-    "protocolTvlUsd": 12559624.9807745,
+    "protocolTvlUsd": 12597664.147259831,
     "protocolCount": 5,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "ZIGChain",
-    "protocolTvlUsd": 12528853.362456156,
+    "protocolTvlUsd": 12355252.68220275,
     "protocolCount": 5,
     "poolCount": 2,
-    "poolTvlUsd": 8371126
-  },
-  {
-    "chain": "Elrond",
-    "protocolTvlUsd": 11962842.859085735,
-    "protocolCount": 25,
-    "poolCount": 8,
-    "poolTvlUsd": 380607
-  },
-  {
-    "chain": "ICP",
-    "protocolTvlUsd": 11840448.896998784,
-    "protocolCount": 13,
-    "poolCount": 38,
-    "poolTvlUsd": 8966679
+    "poolTvlUsd": 8241155
   },
   {
     "chain": "Flow",
-    "protocolTvlUsd": 11757917.448695377,
+    "protocolTvlUsd": 11843207.512714228,
     "protocolCount": 19,
     "poolCount": 7,
-    "poolTvlUsd": 5594207
+    "poolTvlUsd": 5619018
+  },
+  {
+    "chain": "ICP",
+    "protocolTvlUsd": 11760294.698254552,
+    "protocolCount": 13,
+    "poolCount": 38,
+    "poolTvlUsd": 8979637
   },
   {
     "chain": "WEMIX",
-    "protocolTvlUsd": 11728150.25114608,
+    "protocolTvlUsd": 11751550.285545869,
     "protocolCount": 10,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Chainflip",
+    "protocolTvlUsd": 11662622.044761324,
+    "protocolCount": 2,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Ronin",
-    "protocolTvlUsd": 11304249.77031415,
+    "protocolTvlUsd": 11391008.342111237,
     "protocolCount": 11,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Noble",
-    "protocolTvlUsd": 11298682.255318133,
-    "protocolCount": 2,
-    "poolCount": 1,
-    "poolTvlUsd": 72287
-  },
-  {
-    "chain": "Chainflip",
-    "protocolTvlUsd": 11153008.977978673,
-    "protocolCount": 2,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Aleo",
-    "protocolTvlUsd": 10634326.168507144,
-    "protocolCount": 3,
+    "chain": "Elrond",
+    "protocolTvlUsd": 10778175.081193076,
+    "protocolCount": 25,
     "poolCount": 8,
-    "poolTvlUsd": 1963126
+    "poolTvlUsd": 373726
   },
   {
     "chain": "Bifrost Network",
-    "protocolTvlUsd": 10493353.6678157,
+    "protocolTvlUsd": 10736216.489251792,
     "protocolCount": 5,
     "poolCount": 8,
-    "poolTvlUsd": 5470960
+    "poolTvlUsd": 5516053
   },
   {
-    "chain": "Conflux",
-    "protocolTvlUsd": 10134319.025679287,
-    "protocolCount": 11,
+    "chain": "Astar",
+    "protocolTvlUsd": 10706568.05313475,
+    "protocolCount": 41,
     "poolCount": 1,
-    "poolTvlUsd": 137643
+    "poolTvlUsd": 132804
+  },
+  {
+    "chain": "Aleo",
+    "protocolTvlUsd": 10673027.482712647,
+    "protocolCount": 3,
+    "poolCount": 8,
+    "poolTvlUsd": 2021614
+  },
+  {
+    "chain": "Noble",
+    "protocolTvlUsd": 10583597.410269145,
+    "protocolCount": 2,
+    "poolCount": 1,
+    "poolTvlUsd": 72294
   },
   {
     "chain": "Soneium",
-    "protocolTvlUsd": 10077393.148359478,
+    "protocolTvlUsd": 10119344.339369284,
     "protocolCount": 30,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Conflux",
+    "protocolTvlUsd": 9953459.192239827,
+    "protocolCount": 11,
+    "poolCount": 1,
+    "poolTvlUsd": 133247
+  },
+  {
     "chain": "Reya Network",
-    "protocolTvlUsd": 9803718.75956852,
+    "protocolTvlUsd": 9838817.550663628,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Waves",
-    "protocolTvlUsd": 9313165.585976582,
+    "protocolTvlUsd": 9555334.76144323,
     "protocolCount": 11,
     "poolCount": 2,
-    "poolTvlUsd": 155352
+    "poolTvlUsd": 159630
   },
   {
     "chain": "zkSync Era",
-    "protocolTvlUsd": 9142401.595563006,
+    "protocolTvlUsd": 9288312.957782798,
     "protocolCount": 121,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Peaq",
-    "protocolTvlUsd": 8806616.909906361,
+    "protocolTvlUsd": 9125353.587277863,
     "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Kava",
-    "protocolTvlUsd": 8698753.419639206,
+    "protocolTvlUsd": 8952334.924775068,
     "protocolCount": 65,
     "poolCount": 10,
-    "poolTvlUsd": 5758225
+    "poolTvlUsd": 5933635
   },
   {
     "chain": "Qubic",
-    "protocolTvlUsd": 8444344.198286492,
+    "protocolTvlUsd": 8234337.319846548,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "XDC",
-    "protocolTvlUsd": 8414603.13828948,
+    "protocolTvlUsd": 8064390.789440427,
     "protocolCount": 25,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "MegaETH",
-    "protocolTvlUsd": 7432725.404353909,
+    "protocolTvlUsd": 7475484.014785669,
     "protocolCount": 45,
     "poolCount": 8,
-    "poolTvlUsd": 4745780
+    "poolTvlUsd": 4779209
   },
   {
     "chain": "Bifrost",
-    "protocolTvlUsd": 6768277.262587197,
+    "protocolTvlUsd": 6852826.461282224,
     "protocolCount": 3,
     "poolCount": 1,
-    "poolTvlUsd": 180912
+    "poolTvlUsd": 205158
   },
   {
     "chain": "0G",
-    "protocolTvlUsd": 6284098.799568692,
+    "protocolTvlUsd": 6335488.921577694,
     "protocolCount": 14,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Somnia",
-    "protocolTvlUsd": 5930282.986574641,
+    "protocolTvlUsd": 6307321.663842379,
     "protocolCount": 15,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Abstract",
-    "protocolTvlUsd": 5815007.313781925,
+    "protocolTvlUsd": 6287736.979364138,
     "protocolCount": 25,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "IoTeX",
+    "protocolTvlUsd": 6191924.774412786,
+    "protocolCount": 33,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Mixin",
-    "protocolTvlUsd": 5622322.871407782,
+    "protocolTvlUsd": 5870523.871407782,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Bittensor EVM",
-    "protocolTvlUsd": 5444640.981770435,
+    "protocolTvlUsd": 5406143.485375213,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Osmosis",
-    "protocolTvlUsd": 5444024.767459965,
-    "protocolCount": 14,
-    "poolCount": 73,
-    "poolTvlUsd": 5114224
-  },
-  {
-    "chain": "Aurora",
-    "protocolTvlUsd": 5020778.399110153,
-    "protocolCount": 50,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Op_Bnb",
-    "protocolTvlUsd": 4988660.780702602,
+    "protocolTvlUsd": 5007274.923992674,
     "protocolCount": 43,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Gensyn",
-    "protocolTvlUsd": 4776311.206675431,
-    "protocolCount": 1,
+    "chain": "Osmosis",
+    "protocolTvlUsd": 4928288.841114183,
+    "protocolCount": 14,
+    "poolCount": 74,
+    "poolTvlUsd": 5163909
+  },
+  {
+    "chain": "Aurora",
+    "protocolTvlUsd": 4915882.619041337,
+    "protocolCount": 49,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Zircuit",
-    "protocolTvlUsd": 4707225.098702598,
+    "protocolTvlUsd": 4899698.596225289,
     "protocolCount": 16,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Scroll",
-    "protocolTvlUsd": 4589317.111114797,
-    "protocolCount": 122,
-    "poolCount": 5,
-    "poolTvlUsd": 309617
-  },
-  {
     "chain": "Initia",
-    "protocolTvlUsd": 4564121.117911501,
+    "protocolTvlUsd": 4732774.90290016,
     "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Scroll",
+    "protocolTvlUsd": 4714375.844987775,
+    "protocolCount": 122,
+    "poolCount": 5,
+    "poolTvlUsd": 324654
+  },
+  {
+    "chain": "Gensyn",
+    "protocolTvlUsd": 4686588.232527772,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Fuel",
-    "protocolTvlUsd": 4490178.768826431,
+    "protocolTvlUsd": 4585856.432167571,
     "protocolCount": 11,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "GravityBridge",
-    "protocolTvlUsd": 4401871.892571636,
+    "protocolTvlUsd": 4365582.640097122,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "BOB",
-    "protocolTvlUsd": 4199309.88558662,
+    "protocolTvlUsd": 4346707.920570637,
     "protocolCount": 27,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Bitkub",
-    "protocolTvlUsd": 4070565.946381034,
+    "protocolTvlUsd": 4215254.313012004,
     "protocolCount": 15,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Xphere",
-    "protocolTvlUsd": 3903951.9710804797,
+    "protocolTvlUsd": 4020047.928115997,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Hemi",
-    "protocolTvlUsd": 3885055.5086877104,
-    "protocolCount": 37,
-    "poolCount": 5,
-    "poolTvlUsd": 241462
-  },
-  {
     "chain": "Ontology",
-    "protocolTvlUsd": 3865782.8023189995,
+    "protocolTvlUsd": 3938369.7753960006,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Hemi",
+    "protocolTvlUsd": 3843079.524769662,
+    "protocolCount": 37,
+    "poolCount": 5,
+    "poolTvlUsd": 240179
+  },
+  {
     "chain": "VeChain",
-    "protocolTvlUsd": 3494392.344411082,
+    "protocolTvlUsd": 3488414.2659104466,
     "protocolCount": 9,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Terra2",
-    "protocolTvlUsd": 3099432.5266472492,
+    "protocolTvlUsd": 3199503.348710937,
     "protocolCount": 14,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Story",
-    "protocolTvlUsd": 3090546.9883391284,
+    "protocolTvlUsd": 3025120.7416361836,
     "protocolCount": 12,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Verus",
-    "protocolTvlUsd": 2964763.5880280067,
+    "protocolTvlUsd": 2962738.387761325,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Fantom",
-    "protocolTvlUsd": 2802440.0536820935,
-    "protocolCount": 277,
-    "poolCount": 11,
-    "poolTvlUsd": 3425653
-  },
-  {
     "chain": "Supra",
-    "protocolTvlUsd": 2670246.339542736,
+    "protocolTvlUsd": 2885776.710756499,
     "protocolCount": 11,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Octra",
-    "protocolTvlUsd": 2654421.30242444,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
+    "chain": "Fantom",
+    "protocolTvlUsd": 2751106.102940682,
+    "protocolCount": 277,
+    "poolCount": 11,
+    "poolTvlUsd": 3528899
   },
   {
-    "chain": "IoTeX",
-    "protocolTvlUsd": 2651232.843099854,
-    "protocolCount": 32,
+    "chain": "Somnia Tokyo",
+    "protocolTvlUsd": 2546356.0748737887,
+    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Acala",
-    "protocolTvlUsd": 2490669.8056496074,
+    "protocolTvlUsd": 2471917.134487439,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Movement",
-    "protocolTvlUsd": 2400862.6121125277,
+    "protocolTvlUsd": 2411456.841797687,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Dexalot",
+    "protocolTvlUsd": 2356582.5345505127,
+    "protocolCount": 2,
+    "poolCount": 12,
+    "poolTvlUsd": 1732655
+  },
+  {
+    "chain": "Dusk",
+    "protocolTvlUsd": 2348789.6981933727,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Octra",
+    "protocolTvlUsd": 2336014.157600805,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "GateLayer",
-    "protocolTvlUsd": 2304976.407050191,
+    "protocolTvlUsd": 2320078.957750893,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Dexalot",
-    "protocolTvlUsd": 2302106.6029962916,
-    "protocolCount": 2,
-    "poolCount": 12,
-    "poolTvlUsd": 1690766
-  },
-  {
-    "chain": "Dusk",
-    "protocolTvlUsd": 2207256.951144957,
+    "chain": "Gala",
+    "protocolTvlUsd": 2024534.5723123576,
     "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Somnia Tokyo",
-    "protocolTvlUsd": 2164304.590351801,
-    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Metis",
-    "protocolTvlUsd": 1992120.9238161636,
+    "protocolTvlUsd": 1976903.228805955,
     "protocolCount": 53,
     "poolCount": 6,
-    "poolTvlUsd": 124888
-  },
-  {
-    "chain": "Gala",
-    "protocolTvlUsd": 1986244.0780041004,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
+    "poolTvlUsd": 129400
   },
   {
     "chain": "Telos",
-    "protocolTvlUsd": 1896924.5772352912,
+    "protocolTvlUsd": 1892237.2098338183,
     "protocolCount": 35,
     "poolCount": 1,
-    "poolTvlUsd": 35964
+    "poolTvlUsd": 35963
   },
   {
     "chain": "Bitlayer",
-    "protocolTvlUsd": 1551472.7788711903,
+    "protocolTvlUsd": 1637747.0111306906,
     "protocolCount": 27,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Boba",
-    "protocolTvlUsd": 1421665.5402169628,
+    "protocolTvlUsd": 1460005.7752076436,
     "protocolCount": 24,
     "poolCount": 1,
-    "poolTvlUsd": 131602
+    "poolTvlUsd": 129017
   },
   {
     "chain": "Beam",
-    "protocolTvlUsd": 1345767.785720863,
+    "protocolTvlUsd": 1372609.5654523403,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Doma",
-    "protocolTvlUsd": 1226535.1354051935,
-    "protocolCount": 3,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Stratis",
-    "protocolTvlUsd": 1221228.8932467843,
+    "protocolTvlUsd": 1253140.1679049477,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Mode",
-    "protocolTvlUsd": 1196134.0721368804,
+    "protocolTvlUsd": 1250907.1912157296,
     "protocolCount": 67,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Stratis",
+    "protocolTvlUsd": 1220768.6914921964,
+    "protocolCount": 3,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "ENI",
-    "protocolTvlUsd": 1163032.3614399966,
+    "protocolTvlUsd": 1161252.1116252008,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "CORE",
-    "protocolTvlUsd": 1147955.3574708595,
+    "protocolTvlUsd": 1130803.2873053923,
     "protocolCount": 59,
     "poolCount": 5,
-    "poolTvlUsd": 465178
+    "poolTvlUsd": 451087
   },
   {
     "chain": "NEO",
-    "protocolTvlUsd": 1124960.750511644,
+    "protocolTvlUsd": 1125076.8240305413,
     "protocolCount": 6,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Fuse",
-    "protocolTvlUsd": 1121184.0634737872,
-    "protocolCount": 25,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Ergo",
-    "protocolTvlUsd": 1057557.8693899945,
+    "protocolTvlUsd": 1088071.2222105663,
     "protocolCount": 10,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Fuse",
+    "protocolTvlUsd": 1074397.1856729412,
+    "protocolCount": 25,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "IOTA",
-    "protocolTvlUsd": 845719.9185853766,
+    "protocolTvlUsd": 817860.2926925858,
     "protocolCount": 5,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "LUKSO",
-    "protocolTvlUsd": 750371.519774233,
+    "protocolTvlUsd": 811514.0710441341,
     "protocolCount": 6,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "ADI",
-    "protocolTvlUsd": 748764.0299297422,
-    "protocolCount": 2,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Alephium",
-    "protocolTvlUsd": 675682.3668037166,
-    "protocolCount": 10,
-    "poolCount": 3,
-    "poolTvlUsd": 71575
-  },
-  {
-    "chain": "Kucoin",
-    "protocolTvlUsd": 674650.0703284395,
-    "protocolCount": 23,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Prom",
-    "protocolTvlUsd": 672395.88795284,
+    "protocolTvlUsd": 698832.8822055219,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Kucoin",
+    "protocolTvlUsd": 687503.8106606478,
+    "protocolCount": 23,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Alephium",
+    "protocolTvlUsd": 686169.5706599823,
+    "protocolCount": 10,
+    "poolCount": 3,
+    "poolTvlUsd": 72842
+  },
+  {
+    "chain": "Obyte",
+    "protocolTvlUsd": 671095.208943246,
+    "protocolCount": 9,
+    "poolCount": 4,
+    "poolTvlUsd": 54779
+  },
+  {
     "chain": "Wanchain",
-    "protocolTvlUsd": 670273.1972435608,
+    "protocolTvlUsd": 636409.1485342339,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Obyte",
-    "protocolTvlUsd": 649254.7045007866,
-    "protocolCount": 9,
-    "poolCount": 4,
-    "poolTvlUsd": 53129
-  },
-  {
-    "chain": "Igra",
-    "protocolTvlUsd": 609868.8661802106,
-    "protocolCount": 6,
-    "poolCount": 3,
-    "poolTvlUsd": 72372
-  },
-  {
-    "chain": "TAC",
-    "protocolTvlUsd": 599589.8212330259,
-    "protocolCount": 13,
-    "poolCount": 1,
-    "poolTvlUsd": 458052
+    "chain": "ADI",
+    "protocolTvlUsd": 635365.173903754,
+    "protocolCount": 2,
+    "poolCount": 0,
+    "poolTvlUsd": 0
   },
   {
     "chain": "Echelon Chain",
-    "protocolTvlUsd": 565733.7482604352,
+    "protocolTvlUsd": 629233.2972916419,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "ZetaChain",
-    "protocolTvlUsd": 563060.70351062,
-    "protocolCount": 27,
-    "poolCount": 0,
-    "poolTvlUsd": 0
+    "chain": "TAC",
+    "protocolTvlUsd": 596917.1829224305,
+    "protocolCount": 13,
+    "poolCount": 1,
+    "poolTvlUsd": 455139
+  },
+  {
+    "chain": "Igra",
+    "protocolTvlUsd": 586393.402315017,
+    "protocolCount": 6,
+    "poolCount": 2,
+    "poolTvlUsd": 60396
   },
   {
     "chain": "Cyber",
-    "protocolTvlUsd": 556034.3228991188,
+    "protocolTvlUsd": 558518.006042638,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Map",
-    "protocolTvlUsd": 468088.23037937435,
+    "protocolTvlUsd": 458146.32890185225,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
@@ -1275,218 +1268,225 @@
   },
   {
     "chain": "Terra",
-    "protocolTvlUsd": 439955.0019220106,
+    "protocolTvlUsd": 445757.19210137957,
     "protocolCount": 24,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Cronos zkEVM",
-    "protocolTvlUsd": 384032.0661049707,
-    "protocolCount": 12,
-    "poolCount": 5,
-    "poolTvlUsd": 197498
-  },
-  {
     "chain": "Sapphire",
-    "protocolTvlUsd": 355959.257251419,
+    "protocolTvlUsd": 361048.119532173,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Mantra",
-    "protocolTvlUsd": 343516.79981721466,
+    "protocolTvlUsd": 344983.8012540969,
     "protocolCount": 7,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Fogo",
-    "protocolTvlUsd": 325716.6620560723,
-    "protocolCount": 4,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Cosmos",
-    "protocolTvlUsd": 325398.02695025643,
-    "protocolCount": 9,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Krown Network",
-    "protocolTvlUsd": 318884.1853761094,
+    "protocolTvlUsd": 324833.76973066805,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Inertia",
-    "protocolTvlUsd": 308890.5468389829,
-    "protocolCount": 1,
+    "chain": "Cosmos",
+    "protocolTvlUsd": 321586.8470629253,
+    "protocolCount": 9,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Cronos zkEVM",
+    "protocolTvlUsd": 319152.3038217916,
+    "protocolCount": 11,
+    "poolCount": 5,
+    "poolTvlUsd": 200604
+  },
+  {
+    "chain": "Fogo",
+    "protocolTvlUsd": 315629.78949068073,
+    "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Dash",
-    "protocolTvlUsd": 302216.38876326964,
+    "protocolTvlUsd": 306215.6343492613,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "ZetaChain",
+    "protocolTvlUsd": 301730.33414369245,
+    "protocolCount": 27,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Wax",
-    "protocolTvlUsd": 288367.54524360545,
+    "protocolTvlUsd": 287306.58326477,
     "protocolCount": 15,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Arbitrum Nova",
-    "protocolTvlUsd": 274369.95981655776,
+    "protocolTvlUsd": 282400.57024911646,
     "protocolCount": 9,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Gno.land",
-    "protocolTvlUsd": 246720.14738679456,
+    "chain": "Inertia",
+    "protocolTvlUsd": 271574.9944980293,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Karura",
-    "protocolTvlUsd": 242069.45109355246,
-    "protocolCount": 5,
+    "chain": "Nibiru",
+    "protocolTvlUsd": 270682.98836883844,
+    "protocolCount": 13,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Gno.land",
+    "protocolTvlUsd": 249902.095469646,
+    "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Orai",
-    "protocolTvlUsd": 238202.5305640991,
+    "protocolTvlUsd": 242562.7131595577,
     "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Newton",
-    "protocolTvlUsd": 236766.0234799342,
+    "protocolTvlUsd": 235075.17419593869,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "IOTA EVM",
-    "protocolTvlUsd": 222189.4003526879,
-    "protocolCount": 10,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Songbird",
-    "protocolTvlUsd": 215932.11762746683,
+    "protocolTvlUsd": 223975.17349470872,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Theta",
-    "protocolTvlUsd": 206237.0237014846,
+    "protocolTvlUsd": 210086.0397760973,
     "protocolCount": 5,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Nibiru",
-    "protocolTvlUsd": 186822.0825500198,
-    "protocolCount": 13,
+    "chain": "Karura",
+    "protocolTvlUsd": 206591.20779637343,
+    "protocolCount": 5,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Axiome",
-    "protocolTvlUsd": 185468.84932739876,
+    "protocolTvlUsd": 192421.2039982804,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Nolus",
-    "protocolTvlUsd": 184963.77035576737,
+    "protocolTvlUsd": 188796.79390212,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "MultiVAC",
-    "protocolTvlUsd": 181791.64368886987,
-    "protocolCount": 3,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Oasis",
-    "protocolTvlUsd": 178634.30408207898,
+    "protocolTvlUsd": 181812.72317399154,
     "protocolCount": 14,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Europa",
-    "protocolTvlUsd": 177921.31284154492,
-    "protocolCount": 5,
+    "chain": "MultiVAC",
+    "protocolTvlUsd": 181792.26727720298,
+    "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Shape",
-    "protocolTvlUsd": 171358.58737134514,
+    "protocolTvlUsd": 174741.40373888903,
     "protocolCount": 4,
     "poolCount": 2,
-    "poolTvlUsd": 62355
+    "poolTvlUsd": 64311
   },
   {
     "chain": "Elastos",
-    "protocolTvlUsd": 166602.29605928645,
+    "protocolTvlUsd": 167857.97739798442,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Radix",
-    "protocolTvlUsd": 159889.01666229888,
+    "protocolTvlUsd": 160714.7995624795,
     "protocolCount": 20,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Europa",
+    "protocolTvlUsd": 150098.3771039487,
+    "protocolCount": 5,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Dymension",
-    "protocolTvlUsd": 151842.12948217892,
+    "protocolTvlUsd": 149506.41273926687,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Oasys",
-    "protocolTvlUsd": 151220.8438004535,
+    "protocolTvlUsd": 147828.00894791764,
     "protocolCount": 6,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Quai",
-    "protocolTvlUsd": 144009.76977370112,
-    "protocolCount": 3,
+    "chain": "Asset Chain",
+    "protocolTvlUsd": 143129.2750905223,
+    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Asset Chain",
-    "protocolTvlUsd": 142925.1451268806,
-    "protocolCount": 2,
+    "chain": "EthereumPoW",
+    "protocolTvlUsd": 142925.06952339705,
+    "protocolCount": 15,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Quai",
+    "protocolTvlUsd": 141999.36795270114,
+    "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -1499,99 +1499,106 @@
   },
   {
     "chain": "Bittorrent",
-    "protocolTvlUsd": 131407.1704653355,
+    "protocolTvlUsd": 133333.02240392164,
     "protocolCount": 12,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Kasplex",
-    "protocolTvlUsd": 128877.88979386125,
-    "protocolCount": 6,
-    "poolCount": 2,
-    "poolTvlUsd": 25860
+    "chain": "Hibachi",
+    "protocolTvlUsd": 131381.23707107856,
+    "protocolCount": 1,
+    "poolCount": 1,
+    "poolTvlUsd": 129848
   },
   {
-    "chain": "EthereumPoW",
-    "protocolTvlUsd": 125471.4122251065,
-    "protocolCount": 15,
+    "chain": "Cabal",
+    "protocolTvlUsd": 122677.84341114515,
+    "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Hibachi",
-    "protocolTvlUsd": 123027.68728254296,
-    "protocolCount": 1,
-    "poolCount": 1,
-    "poolTvlUsd": 121725
+    "chain": "Kasplex",
+    "protocolTvlUsd": 118269.12595743817,
+    "protocolCount": 6,
+    "poolCount": 2,
+    "poolTvlUsd": 24558
   },
   {
-    "chain": "Cabal",
-    "protocolTvlUsd": 122591.23478752174,
-    "protocolCount": 1,
+    "chain": "TomoChain",
+    "protocolTvlUsd": 117240.97983645072,
+    "protocolCount": 6,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Electroneum",
-    "protocolTvlUsd": 122248.76874297018,
+    "protocolTvlUsd": 113471.24374756892,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Archway",
-    "protocolTvlUsd": 111196.95324355109,
+    "protocolTvlUsd": 109252.60660848526,
     "protocolCount": 5,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Taiko",
-    "protocolTvlUsd": 107107.25674712598,
+    "protocolTvlUsd": 108584.75762734954,
     "protocolCount": 39,
     "poolCount": 1,
-    "poolTvlUsd": 10843
+    "poolTvlUsd": 11165
   },
   {
     "chain": "Shido",
-    "protocolTvlUsd": 106287.86578151163,
+    "protocolTvlUsd": 102330.7613222601,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "TomoChain",
-    "protocolTvlUsd": 100560.49212760942,
-    "protocolCount": 6,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Babylon Genesis",
-    "protocolTvlUsd": 98716.2306977495,
-    "protocolCount": 5,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "XPLA",
-    "protocolTvlUsd": 98151.65559784003,
+    "protocolTvlUsd": 100271.55452349475,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Babylon Genesis",
+    "protocolTvlUsd": 92615.70408824406,
+    "protocolCount": 5,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Shibarium",
-    "protocolTvlUsd": 87156.215248361,
+    "protocolTvlUsd": 92516.13251684088,
     "protocolCount": 19,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Zkfair",
-    "protocolTvlUsd": 84663.38646018691,
+    "protocolTvlUsd": 84668.59698531522,
     "protocolCount": 11,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Yominet",
+    "protocolTvlUsd": 84580.12748285304,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "W Chain",
+    "protocolTvlUsd": 79681.97595043518,
+    "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -1603,260 +1610,225 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Yominet",
-    "protocolTvlUsd": 79189.76241366367,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "W Chain",
-    "protocolTvlUsd": 78207.85344861483,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "QIE",
-    "protocolTvlUsd": 68548.40378120524,
+    "protocolTvlUsd": 68631.2876341553,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Coti",
-    "protocolTvlUsd": 66586.08126108564,
+    "protocolTvlUsd": 66683.97171330827,
     "protocolCount": 6,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Arbitrum-OwnTokens",
+    "protocolTvlUsd": 66323.46737969703,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "RENEC",
-    "protocolTvlUsd": 65531.43956221328,
+    "protocolTvlUsd": 65588.31607792442,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Voi Network",
-    "protocolTvlUsd": 62284.16451499998,
+    "protocolTvlUsd": 62284.775491999986,
     "protocolCount": 2,
     "poolCount": 3,
-    "poolTvlUsd": 62845
+    "poolTvlUsd": 62844
   },
   {
-    "chain": "Arbitrum-OwnTokens",
-    "protocolTvlUsd": 59641.27164789046,
+    "chain": "Pepu",
+    "protocolTvlUsd": 56069.765414763606,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Agoric",
-    "protocolTvlUsd": 55798.91887518954,
+    "protocolTvlUsd": 55028.58304048188,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Pepu",
-    "protocolTvlUsd": 54714.69323109008,
+    "chain": "Civitia",
+    "protocolTvlUsd": 53996.78364712128,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Zilliqa",
-    "protocolTvlUsd": 52848.76999454924,
+    "protocolTvlUsd": 53448.655145637276,
     "protocolCount": 7,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Rayls",
-    "protocolTvlUsd": 49261.47947810394,
+    "protocolTvlUsd": 50185.94504310585,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Ultron",
-    "protocolTvlUsd": 49110.19625063903,
+    "protocolTvlUsd": 49226.07065432017,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Civitia",
-    "protocolTvlUsd": 48493.97179322609,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Goat",
-    "protocolTvlUsd": 44797.4852176716,
-    "protocolCount": 13,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Union",
-    "protocolTvlUsd": 44135.065180829944,
+    "protocolTvlUsd": 45616.32176605654,
     "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "LaChain Network",
-    "protocolTvlUsd": 44034.76246793489,
-    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Rollux",
-    "protocolTvlUsd": 43648.619991034124,
+    "protocolTvlUsd": 44147.58690204641,
     "protocolCount": 4,
     "poolCount": 1,
     "poolTvlUsd": 23978
   },
   {
+    "chain": "LaChain Network",
+    "protocolTvlUsd": 44108.0362144741,
+    "protocolCount": 2,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Goat",
+    "protocolTvlUsd": 44046.709170957816,
+    "protocolCount": 13,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "EnergyWeb",
+    "protocolTvlUsd": 39520.161193186126,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "smartBCH",
-    "protocolTvlUsd": 38930.881994584925,
+    "protocolTvlUsd": 38974.69310525369,
     "protocolCount": 20,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Kadena",
-    "protocolTvlUsd": 37831.66203899963,
+    "protocolTvlUsd": 37211.40116759893,
     "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "EnergyWeb",
-    "protocolTvlUsd": 36728.770054959066,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Eclipse",
-    "protocolTvlUsd": 35912.37686707663,
+    "protocolTvlUsd": 36052.65279119934,
     "protocolCount": 10,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Juno",
-    "protocolTvlUsd": 35107.004848829136,
+    "protocolTvlUsd": 34745.34205163797,
     "protocolCount": 7,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Chromia",
-    "protocolTvlUsd": 31728.031290371426,
+    "protocolTvlUsd": 31753.888242678597,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "LightLink",
-    "protocolTvlUsd": 30112.43330298539,
+    "protocolTvlUsd": 30614.650701565297,
     "protocolCount": 6,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "BESC Hyperchain",
-    "protocolTvlUsd": 29077.299223937676,
-    "protocolCount": 2,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Energi",
-    "protocolTvlUsd": 28812.951341378546,
+    "protocolTvlUsd": 29249.442230664958,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Zora",
-    "protocolTvlUsd": 27486.19750387074,
+    "protocolTvlUsd": 28435.64003306947,
     "protocolCount": 6,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Dungeon",
-    "protocolTvlUsd": 26458.026389084716,
-    "protocolCount": 1,
+    "chain": "BESC Hyperchain",
+    "protocolTvlUsd": 26946.912156949948,
+    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "SASEUL",
-    "protocolTvlUsd": 25864.308421380803,
+    "protocolTvlUsd": 26333.18078936239,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Hydra Chain",
-    "protocolTvlUsd": 25707.505519342852,
+    "chain": "Dungeon",
+    "protocolTvlUsd": 23899.58542888988,
     "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Velas",
-    "protocolTvlUsd": 23018.70378008683,
-    "protocolCount": 12,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Keeta",
-    "protocolTvlUsd": 20137.494848597522,
+    "protocolTvlUsd": 21672.13643283354,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Libre",
-    "protocolTvlUsd": 19957.65855058514,
+    "protocolTvlUsd": 20004.8310241068,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Regen",
+    "protocolTvlUsd": 19369.630552381695,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "XRPL EVM",
-    "protocolTvlUsd": 18356.28049131752,
+    "protocolTvlUsd": 18930.669879574292,
     "protocolCount": 6,
     "poolCount": 1,
-    "poolTvlUsd": 474007
-  },
-  {
-    "chain": "Persistence",
-    "protocolTvlUsd": 17746.266392490517,
-    "protocolCount": 2,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Regen",
-    "protocolTvlUsd": 17670.388368059812,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
+    "poolTvlUsd": 485909
   },
   {
     "chain": "VirBiCoin",
-    "protocolTvlUsd": 16347.48469536414,
+    "protocolTvlUsd": 16355.828420664511,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
@@ -1870,259 +1842,294 @@
   },
   {
     "chain": "OpenGPU",
-    "protocolTvlUsd": 14968.645468890523,
+    "protocolTvlUsd": 15388.065091080285,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Redbelly",
-    "protocolTvlUsd": 14779.056309281568,
+    "protocolTvlUsd": 15205.094470125716,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Matchain",
-    "protocolTvlUsd": 13355.343757460205,
+    "protocolTvlUsd": 13628.361991308702,
     "protocolCount": 6,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Chihuahua",
-    "protocolTvlUsd": 13101.931550962696,
+    "protocolTvlUsd": 13580.009559316251,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Persistence",
+    "protocolTvlUsd": 13246.493209399378,
+    "protocolCount": 2,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "CookieChain",
-    "protocolTvlUsd": 12972.480251177725,
+    "protocolTvlUsd": 12519.116408474049,
     "protocolCount": 7,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "zkLink",
+    "protocolTvlUsd": 12451.560481493612,
+    "protocolCount": 19,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "svmBNB",
-    "protocolTvlUsd": 12147.673582629486,
+    "protocolTvlUsd": 12421.405697414228,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "HeLa",
-    "protocolTvlUsd": 12135.826201362699,
+    "protocolTvlUsd": 12141.89963627169,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "zkLink",
-    "protocolTvlUsd": 11811.028948655128,
-    "protocolCount": 19,
+    "chain": "Icon",
+    "protocolTvlUsd": 11605.999804087502,
+    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "GANchain",
-    "protocolTvlUsd": 9808.047236674842,
+    "protocolTvlUsd": 9928.91091212967,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Pokt",
+    "protocolTvlUsd": 8598.760570862501,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Aura Network",
-    "protocolTvlUsd": 8322.407583471968,
+    "protocolTvlUsd": 8323.558214316772,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Pokt",
-    "protocolTvlUsd": 8213.609250057834,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Zeniq",
-    "protocolTvlUsd": 7486.8225222005885,
+    "protocolTvlUsd": 7377.684578894852,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Q Protocol",
-    "protocolTvlUsd": 6750.8339767503585,
+    "protocolTvlUsd": 7264.999216882461,
     "protocolCount": 3,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "GoChain",
-    "protocolTvlUsd": 6420.750062866808,
-    "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Areon Network",
-    "protocolTvlUsd": 6312.141912990332,
+    "protocolTvlUsd": 6976.691816968989,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "Velas",
+    "protocolTvlUsd": 6525.9348364741045,
+    "protocolCount": 12,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Polygon-OwnTokens",
-    "protocolTvlUsd": 5852.297276347445,
+    "protocolTvlUsd": 6514.296353484277,
     "protocolCount": 2,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "GoChain",
+    "protocolTvlUsd": 6421.331433473365,
+    "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Xai",
-    "protocolTvlUsd": 4221.344013275261,
-    "protocolCount": 3,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "VinuChain",
-    "protocolTvlUsd": 4143.497851336762,
-    "protocolCount": 2,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Vara",
-    "protocolTvlUsd": 3993.3368259544004,
+    "protocolTvlUsd": 4193.955349577364,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Fantom-OwnTokens",
-    "protocolTvlUsd": 3750.242464300085,
+    "protocolTvlUsd": 4170.418853833391,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "VinuChain",
+    "protocolTvlUsd": 4128.849340727299,
+    "protocolCount": 2,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Vara",
+    "protocolTvlUsd": 4110.548198699501,
+    "protocolCount": 3,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Neo X Mainnet",
-    "protocolTvlUsd": 2717.2402848545034,
+    "protocolTvlUsd": 2674.834282699852,
     "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "edgeX L1",
-    "protocolTvlUsd": 2010.5152797706528,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Eden",
-    "protocolTvlUsd": 1708.3480911387828,
+    "protocolTvlUsd": 2010.5968410462679,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Avalanche-OwnTokens",
-    "protocolTvlUsd": 1558.4695816200683,
+    "protocolTvlUsd": 1733.0801909969784,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Eden",
+    "protocolTvlUsd": 1646.7541479605798,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Soon Network",
-    "protocolTvlUsd": 1533.06478733988,
+    "protocolTvlUsd": 1565.1102579157985,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "GGCHAIN",
-    "protocolTvlUsd": 1223.9137476208703,
+    "protocolTvlUsd": 1224.391456149265,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Bitgert",
-    "protocolTvlUsd": 1167.3914892452133,
+    "protocolTvlUsd": 1167.5812518330092,
     "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Celestia",
-    "protocolTvlUsd": 1119.493273778465,
+    "protocolTvlUsd": 1102.0520093588625,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "HashKey Chain",
-    "protocolTvlUsd": 1060.8372775461112,
+    "protocolTvlUsd": 1092.7763945001607,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "OntologyEVM",
-    "protocolTvlUsd": 983.3346113915962,
-    "protocolCount": 3,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Bostrom",
-    "protocolTvlUsd": 858.5438583304496,
+    "chain": "Swan",
+    "protocolTvlUsd": 1091.9963018026854,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
+    "chain": "OntologyEVM",
+    "protocolTvlUsd": 1043.6476014412883,
+    "protocolCount": 3,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Etica",
-    "protocolTvlUsd": 785.513756785321,
+    "protocolTvlUsd": 963.262516216768,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Bostrom",
+    "protocolTvlUsd": 909.2208292143258,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "EDU Chain",
-    "protocolTvlUsd": 737.4315010866625,
+    "protocolTvlUsd": 737.4965383199255,
     "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Bitcichain",
-    "protocolTvlUsd": 732.8264361849799,
+    "protocolTvlUsd": 730.676241375303,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Althea",
-    "protocolTvlUsd": 465.71577330605504,
-    "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Namada",
-    "protocolTvlUsd": 326.70697623570055,
+    "protocolTvlUsd": 465.7223897636636,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Aeternity",
-    "protocolTvlUsd": 325.0207465937986,
+    "protocolTvlUsd": 325.6125804302058,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Namada",
+    "protocolTvlUsd": 311.9849400840782,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Hydra Chain",
+    "protocolTvlUsd": 310.2993800268,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
@@ -2136,91 +2143,91 @@
   },
   {
     "chain": "exSat",
-    "protocolTvlUsd": 190.96039349059203,
+    "protocolTvlUsd": 204.57366496056002,
     "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Bitcoin Swap",
-    "protocolTvlUsd": 163.3525769891853,
+    "protocolTvlUsd": 168.5802395244579,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Intuition",
-    "protocolTvlUsd": 146.87896232540476,
+    "protocolTvlUsd": 161.84088387081138,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Camp",
-    "protocolTvlUsd": 71.09382733962164,
+    "protocolTvlUsd": 71.8348210254484,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Vana",
-    "protocolTvlUsd": 64.45164218103943,
+    "protocolTvlUsd": 70.5800188310949,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Endurance",
-    "protocolTvlUsd": 26.41168617753949,
+    "protocolTvlUsd": 26.4106522082068,
     "protocolCount": 4,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Darwinia",
-    "protocolTvlUsd": 24.034441729150778,
+    "protocolTvlUsd": 24.180415387798757,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Luxa",
-    "protocolTvlUsd": 15.855757084551106,
+    "protocolTvlUsd": 16.37978418246482,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "JOC",
-    "protocolTvlUsd": 10.671456120491134,
+    "protocolTvlUsd": 10.550829912091725,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "MTT Network",
-    "protocolTvlUsd": 3.4054978626443866,
+    "protocolTvlUsd": 3.4069125183681574,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "treasury",
-    "protocolTvlUsd": 0.2616638221223246,
+    "protocolTvlUsd": 0.2523751620912,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Shiden",
-    "protocolTvlUsd": 0.01744434967673047,
+    "protocolTvlUsd": 0.017779485581803613,
     "protocolCount": 5,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
     "chain": "Optimism-OwnTokens",
-    "protocolTvlUsd": 1.203626592763188e-11,
+    "protocolTvlUsd": 1.338480667108458e-11,
     "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
@@ -2282,6 +2289,13 @@
     "poolTvlUsd": 0
   },
   {
+    "chain": "Odyssey",
+    "protocolTvlUsd": 0,
+    "protocolCount": 2,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "Sophon",
     "protocolTvlUsd": 0,
     "protocolCount": 5,
@@ -2289,11 +2303,11 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Odyssey",
+    "chain": "Kusama",
     "protocolTvlUsd": 0,
-    "protocolCount": 2,
-    "poolCount": 0,
-    "poolTvlUsd": 0
+    "protocolCount": 1,
+    "poolCount": 1,
+    "poolTvlUsd": 214350
   },
   {
     "chain": "Dogechain",
@@ -2310,23 +2324,16 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Kusama",
+    "chain": "Plume",
     "protocolTvlUsd": 0,
-    "protocolCount": 1,
-    "poolCount": 1,
-    "poolTvlUsd": 214483
+    "protocolCount": 7,
+    "poolCount": 0,
+    "poolTvlUsd": 0
   },
   {
     "chain": "Lisk",
     "protocolTvlUsd": 0,
     "protocolCount": 6,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Plume",
-    "protocolTvlUsd": 0,
-    "protocolCount": 7,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2408,16 +2415,16 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Eventum",
+    "chain": "Evmos",
     "protocolTvlUsd": 0,
-    "protocolCount": 1,
+    "protocolCount": 13,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Evmos",
+    "chain": "Eventum",
     "protocolTvlUsd": 0,
-    "protocolCount": 13,
+    "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2464,6 +2471,13 @@
     "poolTvlUsd": 0
   },
   {
+    "chain": "Mint",
+    "protocolTvlUsd": 0,
+    "protocolCount": 3,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
     "chain": "DuckChain",
     "protocolTvlUsd": 0,
     "protocolCount": 2,
@@ -2492,9 +2506,9 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Mint",
+    "chain": "WINR",
     "protocolTvlUsd": 0,
-    "protocolCount": 3,
+    "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2502,13 +2516,6 @@
     "chain": "Meter",
     "protocolTvlUsd": 0,
     "protocolCount": 10,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "WINR",
-    "protocolTvlUsd": 0,
-    "protocolCount": 1,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2527,16 +2534,16 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Migaloo",
+    "chain": "IOTA EVM",
     "protocolTvlUsd": 0,
-    "protocolCount": 3,
+    "protocolCount": 9,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Degen",
+    "chain": "Migaloo",
     "protocolTvlUsd": 0,
-    "protocolCount": 8,
+    "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2548,9 +2555,9 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Echelon",
+    "chain": "Degen",
     "protocolTvlUsd": 0,
-    "protocolCount": 3,
+    "protocolCount": 8,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2569,14 +2576,14 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Fluence",
+    "chain": "Echelon",
     "protocolTvlUsd": 0,
-    "protocolCount": 1,
+    "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Swan",
+    "chain": "Fluence",
     "protocolTvlUsd": 0,
     "protocolCount": 1,
     "poolCount": 0,
@@ -2590,14 +2597,14 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Artela",
+    "chain": "Ancient8",
     "protocolTvlUsd": 0,
     "protocolCount": 3,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
   {
-    "chain": "Ancient8",
+    "chain": "Artela",
     "protocolTvlUsd": 0,
     "protocolCount": 3,
     "poolCount": 0,
@@ -2660,9 +2667,9 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "ShimmerEVM",
+    "chain": "REI",
     "protocolTvlUsd": 0,
-    "protocolCount": 4,
+    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2677,13 +2684,6 @@
     "chain": "BounceBit",
     "protocolTvlUsd": 0,
     "protocolCount": 6,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "REI",
-    "protocolTvlUsd": 0,
-    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2737,9 +2737,9 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Hydra",
+    "chain": "Genesys",
     "protocolTvlUsd": 0,
-    "protocolCount": 1,
+    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2747,13 +2747,6 @@
     "chain": "Loop",
     "protocolTvlUsd": 0,
     "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Genesys",
-    "protocolTvlUsd": 0,
-    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2779,13 +2772,6 @@
     "poolTvlUsd": 0
   },
   {
-    "chain": "Neon",
-    "protocolTvlUsd": 0,
-    "protocolCount": 7,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
     "chain": "Umee",
     "protocolTvlUsd": 0,
     "protocolCount": 1,
@@ -2803,6 +2789,20 @@
     "chain": "DSC",
     "protocolTvlUsd": 0,
     "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "ShimmerEVM",
+    "protocolTvlUsd": 0,
+    "protocolCount": 4,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Neon",
+    "protocolTvlUsd": 0,
+    "protocolCount": 7,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -2871,6 +2871,13 @@
   },
   {
     "chain": "OXFUN",
+    "protocolTvlUsd": 0,
+    "protocolCount": 1,
+    "poolCount": 0,
+    "poolTvlUsd": 0
+  },
+  {
+    "chain": "Hydra",
     "protocolTvlUsd": 0,
     "protocolCount": 1,
     "poolCount": 0,
@@ -2985,13 +2992,6 @@
     "chain": "DFK",
     "protocolTvlUsd": 0,
     "protocolCount": 1,
-    "poolCount": 0,
-    "poolTvlUsd": 0
-  },
-  {
-    "chain": "Icon",
-    "protocolTvlUsd": 0,
-    "protocolCount": 2,
     "poolCount": 0,
     "poolTvlUsd": 0
   },
@@ -3286,91 +3286,91 @@
     "chain": "BSC",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
-    "poolCount": 476,
-    "poolTvlUsd": 4896662599
+    "poolCount": 475,
+    "poolTvlUsd": 5139876582
   },
   {
     "chain": "XRPL",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
-    "poolCount": 144,
-    "poolTvlUsd": 214455762
+    "poolCount": 138,
+    "poolTvlUsd": 212741077
   },
   {
     "chain": "Xlayer",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
     "poolCount": 36,
-    "poolTvlUsd": 404769668
+    "poolTvlUsd": 406969169
   },
   {
     "chain": "Gnosis",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
     "poolCount": 25,
-    "poolTvlUsd": 62876769
-  },
-  {
-    "chain": "OP Mainnet",
-    "protocolTvlUsd": 0,
-    "protocolCount": 0,
-    "poolCount": 297,
-    "poolTvlUsd": 123348047
+    "poolTvlUsd": 63953692
   },
   {
     "chain": "Bob",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
-    "poolCount": 8,
-    "poolTvlUsd": 26538341
+    "poolCount": 9,
+    "poolTvlUsd": 28614856
+  },
+  {
+    "chain": "OP Mainnet",
+    "protocolTvlUsd": 0,
+    "protocolCount": 0,
+    "poolCount": 299,
+    "poolTvlUsd": 126184448
   },
   {
     "chain": "MultiversX",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
-    "poolCount": 32,
-    "poolTvlUsd": 6294323
+    "poolCount": 31,
+    "poolTvlUsd": 6081465
   },
   {
     "chain": "Fuel Ignition",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
     "poolCount": 1,
-    "poolTvlUsd": 706799
-  },
-  {
-    "chain": "Rootstock",
-    "protocolTvlUsd": 0,
-    "protocolCount": 0,
-    "poolCount": 9,
-    "poolTvlUsd": 1958613
+    "poolTvlUsd": 722546
   },
   {
     "chain": "Echelon Initia",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
     "poolCount": 4,
-    "poolTvlUsd": 1113406
+    "poolTvlUsd": 1265836
+  },
+  {
+    "chain": "Rootstock",
+    "protocolTvlUsd": 0,
+    "protocolCount": 0,
+    "poolCount": 9,
+    "poolTvlUsd": 2073004
   },
   {
     "chain": "Opbnb",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
     "poolCount": 4,
-    "poolTvlUsd": 375813
+    "poolTvlUsd": 377272
   },
   {
     "chain": "ZKsync Era",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
     "poolCount": 8,
-    "poolTvlUsd": 441557
+    "poolTvlUsd": 448075
   },
   {
     "chain": "Neo",
     "protocolTvlUsd": 0,
     "protocolCount": 0,
     "poolCount": 7,
-    "poolTvlUsd": 175530
+    "poolTvlUsd": 175529
   }
 ]
